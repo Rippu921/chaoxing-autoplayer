@@ -59,8 +59,8 @@
 
 ## 我该怎么使用
 
-1. 安装 [Tampermonkey](https://www.tampermonkey.net/) 或 Violentmonkey。（不会装可以问度娘）
-2. 在 [Releases](../../releases) 页面下载最新的脚本（目前最新的是‘chaoxing-autoplayer-5.0.user.js’），用记事本打开。
+1. 首先保证安装过 [Tampermonkey](https://www.tampermonkey.net/) 或 Violentmonkey。（不会装可以问度娘）
+2. 在 [Releases](../../releases) 页面下载最新的脚本（目前最新的是`chaoxing-autoplayer-5.0.user.js`），用记事本打开。
 3. 打开管理器 → 新建脚本 → 在记事本复制，在浏览器粘贴你下载的脚本的全文 → 保存。
 4. 进入课程视频页，检查脚本是否正常运行。
 
