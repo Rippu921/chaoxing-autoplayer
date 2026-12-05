@@ -60,8 +60,9 @@
 ## 我该怎么使用
 
 1. 安装 [Tampermonkey](https://www.tampermonkey.net/) 或 Violentmonkey。（不会装可以问度娘）
-2. 打开管理器 → 新建脚本 → 粘贴 [`chaoxing-video-helper.user.js`](chaoxing-autohelper.user.js) 全文 → 保存。
-3. 进入课程视频页，页面会被替换成脚本界面。
+2. 在 [Releases](../../releases) 页面下载最新的 `chaoxing-autohelper.user.js`，用记事本打开。
+3. 打开管理器 → 新建脚本 → 在记事本复制，在浏览器粘贴你下载的脚本的全文 → 保存。
+4. 进入课程视频页，检查脚本是否正常运行。
 
 > 装过旧版本的，请先在管理面板删掉旧条目再装：脚本 ID 随 `@namespace` 变化，两份同时存在会重复上报、互相抢翻页信号。
 
